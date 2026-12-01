@@ -1,0 +1,42 @@
+{
+  "repo": "BIOSTAR-Desktop-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "BIOSTAR Desktop AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for BIOSTAR Desktop AMD (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "biostar"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/BIOSTAR/A520MS",
+      "slug": "biostar-a520ms-efi",
+      "title_en": "BIOSTAR A520MS",
+      "folder": "BIOSTAR-A520MS",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/BIOSTAR/B550T-SILVER",
+      "slug": "biostar-b550t-silver-efi",
+      "title_en": "BIOSTAR B550T-SILVER",
+      "folder": "BIOSTAR-B550T-SILVER",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/BIOSTAR/B650MP-E PRO",
+      "slug": "biostar-b650mp-e-pro-rx6750gre-efi",
+      "title_en": "BIOSTAR B650MP-E PRO RX6750GRE",
+      "folder": "BIOSTAR-B650MP-E-PRO-RX6750GRE",
+      "version": "1.0.8"
+    }
+  ]
+}
