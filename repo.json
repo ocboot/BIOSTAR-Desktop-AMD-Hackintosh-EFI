@@ -4,7 +4,7 @@
   "platform": "AMD",
   "device_type": "Desktop",
   "display_name": "BIOSTAR Desktop AMD",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for BIOSTAR Desktop AMD (3 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for BIOSTAR Desktop AMD Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
