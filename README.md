@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **BIOSTAR A520MS** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-AMD-Hackintosh-EFI/releases/download/latest/BIOSTAR-A520MS-EFI.7z) · [Details](https://ocboot.com/biostar-a520ms-efi/)
-- **BIOSTAR B550T-SILVER** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-AMD-Hackintosh-EFI/releases/download/latest/BIOSTAR-B550T-SILVER-EFI.7z) · [Details](https://ocboot.com/biostar-b550t-silver-efi/)
-- **BIOSTAR B650MP-E PRO RX6750GRE** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-AMD-Hackintosh-EFI/releases/download/latest/BIOSTAR-B650MP-E-PRO-RX6750GRE-EFI.7z) · [Details](https://ocboot.com/biostar-b650mp-e-pro-rx6750gre-efi/)
+- **BIOSTAR A520MS** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-AMD-Hackintosh-EFI/releases/download/latest/BIOSTAR-A520MS-EFI.7z) · [Details](https://ocboot.com/biostar-a520ms-hackintosh-efi/)
+- **BIOSTAR B550T-SILVER** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-AMD-Hackintosh-EFI/releases/download/latest/BIOSTAR-B550T-SILVER-EFI.7z) · [Details](https://ocboot.com/biostar-b550t-silver-hackintosh-efi/)
+- **BIOSTAR B650MP-E PRO RX6750GRE** — [EFI Download](https://github.com/ocboot/BIOSTAR-Desktop-AMD-Hackintosh-EFI/releases/download/latest/BIOSTAR-B650MP-E-PRO-RX6750GRE-EFI.7z) · [Details](https://ocboot.com/biostar-b650mp-e-pro-rx6750gre-hackintosh-efi/)
 
 ## Installation Guide
 
